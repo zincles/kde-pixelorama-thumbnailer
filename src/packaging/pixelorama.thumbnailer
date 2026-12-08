@@ -1,0 +1,4 @@
+[Thumbnailer Entry]
+TryExec=/usr/bin/kde-pixelorama-thumbnailer
+Exec=/usr/bin/kde-pixelorama-thumbnailer %i %o %s
+MimeType=application/x-pixelorama;image/pxo;

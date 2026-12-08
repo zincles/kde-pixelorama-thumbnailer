@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-pixelorama">
+    <comment>Pixelorama Project</comment>
+    <comment xml:lang="zh_CN">Pixelorama 项目</comment>
+    <alias type="image/pxo"/>
+    <glob pattern="*.pxo"/>
+  </mime-type>
+</mime-info>
